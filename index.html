@@ -1,0 +1,1249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Benoît-Damien Copin-Fleury — Senior Project Director</title>
+<meta name="description" content="Senior Project Director with 20+ years in offshore oil &amp; gas, operations, drilling, and energy transition. IWCC, EPC, P&amp;L ownership up to $150M+." />
+<meta name="theme-color" content="#0b1b2e" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Benoît-Damien Copin-Fleury — Senior Project Director" />
+<meta property="og:description" content="Project Director · Operations &amp; Drilling Manager · Oil &amp; Gas · Energy Transition · Offshore Renewables" />
+<meta property="og:type" content="website" />
+
+<!-- Fonts: elegant pairing — Cormorant Garamond for display, Inter for body -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  /* ---------- Theme ---------- */
+  :root {
+    --navy-900: #07111e;
+    --navy-800: #0b1b2e;
+    --navy-700: #112a44;
+    --navy-600: #18385a;
+    --ink: #e7ecf3;
+    --ink-soft: #b9c4d3;
+    --ink-mute: #8592a6;
+    --gold: #c9a961;
+    --gold-soft: #d9bf80;
+    --gold-deep: #a6873f;
+    --line: rgba(201, 169, 97, 0.28);
+    --panel: rgba(255, 255, 255, 0.035);
+    --panel-strong: rgba(255, 255, 255, 0.06);
+    --shadow-lg: 0 30px 60px -20px rgba(0, 0, 0, 0.55);
+    --shadow-sm: 0 10px 30px -15px rgba(0, 0, 0, 0.6);
+    --radius: 14px;
+    --radius-sm: 8px;
+    --max: 1160px;
+    --ease: cubic-bezier(.2,.7,.2,1);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    font-weight: 400;
+    font-size: 16.5px;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--navy-900);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  /* Soft cinematic background */
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    background:
+      radial-gradient(1200px 800px at 15% -10%, rgba(24, 56, 90, .55), transparent 60%),
+      radial-gradient(1000px 700px at 110% 10%, rgba(201, 169, 97, .08), transparent 55%),
+      radial-gradient(900px 600px at 50% 120%, rgba(17, 42, 68, .7), transparent 55%),
+      linear-gradient(180deg, var(--navy-900), #050c16);
+    z-index: -2;
+  }
+  body::after {
+    content: "";
+    position: fixed; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Cormorant Garamond", "Times New Roman", serif;
+    font-weight: 500;
+    letter-spacing: 0.005em;
+    margin: 0 0 .5em;
+    color: #f4f7fb;
+  }
+
+  h1 { font-size: clamp(2.6rem, 5.2vw, 4.6rem); line-height: 1.05; font-weight: 500; }
+  h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 500; }
+  h3 { font-size: 1.35rem; font-weight: 600; }
+  p { margin: 0 0 1em; color: var(--ink-soft); }
+  a { color: var(--gold-soft); text-decoration: none; transition: color .2s var(--ease); }
+  a:hover { color: var(--gold); }
+
+  .container { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+
+  /* ---------- Navigation ---------- */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 50;
+    backdrop-filter: saturate(140%) blur(16px);
+    -webkit-backdrop-filter: saturate(140%) blur(16px);
+    background: rgba(7, 17, 30, 0.55);
+    border-bottom: 1px solid transparent;
+    transition: background .35s var(--ease), border-color .35s var(--ease);
+  }
+  .nav.scrolled {
+    background: rgba(7, 17, 30, 0.82);
+    border-bottom-color: var(--line);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 68px;
+  }
+  .brand {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.35rem; font-weight: 600;
+    letter-spacing: .08em;
+    color: #f4f7fb;
+    display: inline-flex; align-items: center; gap: 12px;
+  }
+  .brand .monogram {
+    display: inline-grid; place-items: center;
+    width: 36px; height: 36px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: .9rem; letter-spacing: .1em;
+    border-radius: 50%;
+    font-family: "Inter", sans-serif; font-weight: 600;
+  }
+  .nav-links { display: flex; gap: 28px; align-items: center; }
+  .nav-links a {
+    color: var(--ink-soft);
+    font-size: .92rem;
+    letter-spacing: .04em;
+    font-weight: 500;
+    position: relative;
+    padding: 6px 0;
+  }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; bottom: 0; height: 1px; width: 0%;
+    background: var(--gold);
+    transition: width .35s var(--ease);
+  }
+  .nav-links a:hover { color: #fff; }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-cta {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 9px 18px;
+    border-radius: 999px;
+    font-size: .85rem; letter-spacing: .06em;
+    transition: all .3s var(--ease);
+  }
+  .nav-cta:hover { background: var(--gold); color: var(--navy-900); }
+
+  .nav-toggle {
+    display: none; background: none; border: none;
+    width: 32px; height: 32px; padding: 0; color: var(--ink);
+    cursor: pointer;
+  }
+  .nav-toggle span {
+    display: block; width: 22px; height: 1.5px; background: currentColor; margin: 5px auto;
+    transition: transform .3s var(--ease), opacity .2s var(--ease);
+  }
+  .nav.open .nav-toggle span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .nav.open .nav-toggle span:nth-child(2) { opacity: 0; }
+  .nav.open .nav-toggle span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  @media (max-width: 840px) {
+    .nav-toggle { display: block; }
+    .nav-links {
+      position: absolute; top: 68px; left: 0; right: 0;
+      flex-direction: column; gap: 0; align-items: stretch;
+      background: rgba(7, 17, 30, 0.97);
+      border-bottom: 1px solid var(--line);
+      padding: 10px 24px 24px;
+      transform: translateY(-8px); opacity: 0; pointer-events: none;
+      transition: transform .3s var(--ease), opacity .3s var(--ease);
+    }
+    .nav-links a { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.05); }
+    .nav.open .nav-links { transform: translateY(0); opacity: 1; pointer-events: auto; }
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: grid;
+    align-items: center;
+    padding: 120px 0 60px;
+    overflow: hidden;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 64px;
+    align-items: center;
+  }
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-family: "Inter", sans-serif;
+    font-size: .78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: .28em;
+    color: var(--gold);
+    margin-bottom: 18px;
+  }
+  .eyebrow::before {
+    content: ""; width: 36px; height: 1px; background: var(--gold);
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--gold);
+  }
+  .hero .lede {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.2rem, 2.1vw, 1.55rem);
+    font-weight: 300;
+    color: var(--ink-soft);
+    max-width: 52ch;
+    margin: 8px 0 24px;
+    line-height: 1.5;
+  }
+  .tagline {
+    font-size: .95rem;
+    color: var(--ink-mute);
+    letter-spacing: .05em;
+    display: flex; gap: 14px; flex-wrap: wrap; align-items: center;
+    margin-bottom: 36px;
+  }
+  .tagline .dot { color: var(--gold); }
+
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 24px;
+    font-size: .92rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-weight: 500;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all .35s var(--ease);
+    font-family: "Inter", sans-serif;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--navy-900);
+    border-color: var(--gold);
+  }
+  .btn-primary:hover {
+    background: var(--gold-soft); color: var(--navy-900);
+    transform: translateY(-2px);
+    box-shadow: 0 18px 40px -20px rgba(201,169,97,.6);
+  }
+  .btn-ghost {
+    color: var(--ink);
+    border-color: rgba(255,255,255,.2);
+    background: transparent;
+  }
+  .btn-ghost:hover {
+    color: var(--gold);
+    border-color: var(--gold);
+  }
+  .btn svg { width: 16px; height: 16px; }
+
+  /* Portrait frame */
+  .portrait-wrap {
+    position: relative;
+    justify-self: center;
+    width: min(420px, 85vw);
+    aspect-ratio: 4 / 5;
+  }
+  .portrait {
+    position: relative; z-index: 2;
+    width: 100%; height: 100%;
+    border-radius: 4px;
+    background: linear-gradient(160deg, var(--navy-700), var(--navy-800) 70%);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+  .portrait img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+    filter: saturate(92%) contrast(104%) brightness(96%);
+    transition: filter .9s var(--ease), transform .9s var(--ease);
+  }
+  .portrait:hover img {
+    filter: saturate(105%) contrast(104%) brightness(100%);
+    transform: scale(1.015);
+  }
+  .portrait .monogram-svg {
+    position: absolute; inset: 0;
+  }
+  /* Editorial overlay for legibility and mood */
+  .portrait-overlay {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(7,17,30,0.12) 0%, rgba(7,17,30,0) 30%, rgba(7,17,30,0) 55%, rgba(7,17,30,0.82) 100%),
+      linear-gradient(135deg, rgba(24,56,90,0.18), rgba(201,169,97,0.06) 60%, transparent);
+    pointer-events: none;
+    mix-blend-mode: normal;
+  }
+  .portrait-plate {
+    position: absolute;
+    left: 22px; right: 22px; bottom: 20px;
+    display: flex; flex-direction: column;
+    gap: 4px;
+    color: #f4f7fb;
+    letter-spacing: .04em;
+  }
+  .portrait-plate::before {
+    content: ""; width: 28px; height: 1px;
+    background: var(--gold);
+    margin-bottom: 8px;
+  }
+  .portrait-plate .plate-name {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.25rem; font-weight: 500;
+    letter-spacing: .015em;
+  }
+  .portrait-plate .plate-title {
+    font-size: .7rem;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+  }
+  /* gold frame offset */
+  .portrait-wrap::before {
+    content: ""; position: absolute;
+    inset: 18px -18px -18px 18px;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .portrait-wrap::after {
+    content: ""; position: absolute;
+    top: 12px; left: -28px;
+    width: 120px; height: 1px;
+    background: var(--gold);
+    opacity: .7;
+  }
+
+  /* Scroll cue */
+  .scroll-cue {
+    position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    color: var(--ink-mute);
+    font-size: .72rem; letter-spacing: .3em; text-transform: uppercase;
+  }
+  .scroll-cue .line {
+    width: 1px; height: 40px; background: linear-gradient(var(--gold), transparent);
+    animation: cueLine 2.6s var(--ease) infinite;
+  }
+  @keyframes cueLine {
+    0% { transform: scaleY(0); transform-origin: top; opacity: 1; }
+    60% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+    60.01% { transform: scaleY(1); transform-origin: bottom; opacity: 1; }
+    100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+  }
+
+  /* ---------- Sections ---------- */
+  section {
+    padding: 120px 0;
+    position: relative;
+  }
+  .section-head {
+    max-width: 720px; margin-bottom: 56px;
+  }
+  .section-head .kicker {
+    font-family: "Inter", sans-serif;
+    font-size: .72rem; letter-spacing: .3em; text-transform: uppercase;
+    color: var(--gold); display: inline-block; margin-bottom: 16px;
+    padding-left: 52px; position: relative;
+  }
+  .section-head .kicker::before {
+    content: ""; position: absolute; left: 0; top: 50%;
+    width: 40px; height: 1px; background: var(--gold);
+  }
+  .section-head h2 { margin-bottom: 10px; }
+  .section-head p { font-size: 1.05rem; color: var(--ink-soft); }
+
+  /* About */
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  }
+  @media (max-width: 880px) { .about-grid { grid-template-columns: 1fr; gap: 36px; } }
+  .about-grid .col-lead {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.45rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #f4f7fb;
+  }
+  .about-grid .col-lead em { color: var(--gold); font-style: italic; }
+  .about-grid p + p { margin-top: 1em; }
+
+  .quickfacts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin-top: 36px;
+  }
+  .quickfacts .qf {
+    background: var(--navy-900);
+    padding: 24px 22px;
+  }
+  .qf .qf-value {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.2rem; font-weight: 500; color: var(--gold);
+    line-height: 1;
+  }
+  .qf .qf-label {
+    display: block; margin-top: 8px;
+    font-size: .75rem; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* Core competencies */
+  .comp-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  @media (max-width: 880px) { .comp-grid { grid-template-columns: repeat(2, 1fr); } }
+  .comp-cell {
+    background: var(--navy-900);
+    padding: 26px 22px;
+    position: relative;
+    overflow: hidden;
+    transition: background .4s var(--ease);
+  }
+  .comp-cell::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(201,169,97,0), rgba(201,169,97,.06));
+    opacity: 0; transition: opacity .4s var(--ease);
+  }
+  .comp-cell:hover::before { opacity: 1; }
+  .comp-cell .num {
+    font-family: "Cormorant Garamond", serif;
+    font-size: .95rem; color: var(--gold); letter-spacing: .1em;
+  }
+  .comp-cell h4 {
+    font-family: "Inter", sans-serif;
+    font-size: .98rem; font-weight: 600; color: var(--ink);
+    margin: 10px 0 0;
+    letter-spacing: .01em;
+  }
+
+  /* Experience timeline */
+  .timeline {
+    position: relative;
+    padding-left: 40px;
+  }
+  .timeline::before {
+    content: ""; position: absolute; left: 9px; top: 8px; bottom: 8px;
+    width: 1px; background: linear-gradient(var(--gold), transparent 90%);
+  }
+  .tl-item {
+    position: relative;
+    padding-bottom: 48px;
+  }
+  .tl-item:last-child { padding-bottom: 0; }
+  .tl-item::before {
+    content: ""; position: absolute;
+    left: -40px; top: 10px;
+    width: 19px; height: 19px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    background: var(--navy-900);
+    transition: background .4s var(--ease), transform .4s var(--ease);
+  }
+  .tl-item::after {
+    content: ""; position: absolute;
+    left: -34px; top: 16px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--gold);
+    transform: scale(0);
+    transition: transform .4s var(--ease) .1s;
+  }
+  .tl-item.in::after { transform: scale(1); }
+  .tl-item .tl-date {
+    font-size: .78rem; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .tl-item h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.7rem; font-weight: 500;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .tl-item .tl-company {
+    font-size: .95rem; color: var(--ink);
+    margin-bottom: 12px;
+  }
+  .tl-item .tl-company .sep { color: var(--gold); margin: 0 10px; }
+  .tl-item ul {
+    list-style: none; padding: 0; margin: 0;
+  }
+  .tl-item li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 10px;
+    color: var(--ink-soft);
+    font-size: .96rem;
+    line-height: 1.55;
+  }
+  .tl-item li::before {
+    content: "▸";
+    position: absolute; left: 0; top: 0;
+    color: var(--gold); font-size: .8rem;
+  }
+
+  /* Projects / Portfolio */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  @media (max-width: 960px) { .projects-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) { .projects-grid { grid-template-columns: 1fr; } }
+  .project {
+    position: relative;
+    padding: 36px 30px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    overflow: hidden;
+    transition: transform .45s var(--ease), border-color .35s var(--ease), background .35s var(--ease);
+  }
+  .project::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform .5s var(--ease);
+  }
+  .project:hover { transform: translateY(-4px); border-color: rgba(201,169,97,.55); background: var(--panel-strong); }
+  .project:hover::before { transform: scaleX(1); }
+  .project .pr-tag {
+    display: inline-block;
+    padding: 4px 12px; border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: .7rem; letter-spacing: .2em; text-transform: uppercase;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .project h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.55rem; font-weight: 500;
+    margin-bottom: 12px;
+  }
+  .project .pr-client {
+    font-size: .85rem; color: var(--ink-mute);
+    margin-bottom: 14px; letter-spacing: .06em;
+  }
+  .project p { font-size: .93rem; margin-bottom: 0; }
+  .project .pr-metrics {
+    display: flex; gap: 20px; flex-wrap: wrap;
+    margin-top: 22px; padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.06);
+  }
+  .pr-metrics .m { font-size: .8rem; color: var(--ink-mute); }
+  .pr-metrics .m strong {
+    display: block; color: var(--gold);
+    font-family: "Cormorant Garamond", serif; font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 2px;
+  }
+
+  /* Contact */
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+    align-items: start;
+  }
+  @media (max-width: 880px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-list { list-style: none; padding: 0; margin: 0 0 36px; }
+  .contact-list li {
+    display: flex; gap: 16px; align-items: center;
+    padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.06);
+  }
+  .contact-list li:last-child { border-bottom: none; }
+  .contact-list .ic {
+    width: 38px; height: 38px; display: grid; place-items: center;
+    border: 1px solid var(--line); color: var(--gold);
+    border-radius: 50%;
+  }
+  .contact-list .lbl { font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-mute); }
+  .contact-list .val { color: var(--ink); font-size: .98rem; }
+
+  .socials {
+    display: flex; gap: 12px;
+  }
+  .socials a {
+    width: 44px; height: 44px; display: grid; place-items: center;
+    border: 1px solid var(--line); color: var(--ink-soft);
+    border-radius: 50%;
+    transition: all .3s var(--ease);
+  }
+  .socials a:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+  .socials svg { width: 18px; height: 18px; fill: currentColor; }
+
+  /* Form */
+  form.contact-form {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    padding: 32px;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 520px) { .form-row { grid-template-columns: 1fr; } }
+  .field { margin-bottom: 18px; position: relative; }
+  .field label {
+    display: block;
+    font-size: .72rem; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--ink-mute); margin-bottom: 8px;
+  }
+  .field input, .field textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+    color: var(--ink);
+    padding: 10px 0;
+    font: inherit; font-size: .98rem;
+    outline: none;
+    transition: border-color .3s var(--ease);
+  }
+  .field textarea { resize: vertical; min-height: 110px; }
+  .field input:focus, .field textarea:focus {
+    border-bottom-color: var(--gold);
+  }
+  .form-note {
+    font-size: .8rem; color: var(--ink-mute);
+    margin-top: 10px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 40px 0 60px;
+    border-top: 1px solid rgba(255,255,255,.06);
+    color: var(--ink-mute);
+    font-size: .86rem;
+  }
+  .footer-inner {
+    display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;
+  }
+
+  /* ---------- Reveal animation ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity .9s var(--ease), transform .9s var(--ease);
+    will-change: opacity, transform;
+  }
+  .reveal.in { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: .08s; }
+  .reveal-delay-2 { transition-delay: .16s; }
+  .reveal-delay-3 { transition-delay: .24s; }
+  .reveal-delay-4 { transition-delay: .32s; }
+
+  /* Hero text stagger */
+  .hero .reveal { transition-duration: 1.1s; }
+
+  /* Counter styling via data-count */
+  .count { font-variant-numeric: tabular-nums; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: .01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: .01ms !important;
+    }
+    .reveal { opacity: 1 !important; transform: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <span class="monogram">BC</span>
+      Benoît-Damien Copin-Fleury
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="CV_Benoit_CopinFleury_EN_2026.pdf" download class="nav-cta">Download CV</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow reveal">Senior Project Director</div>
+      <h1 class="reveal reveal-delay-1">
+        Delivering complex offshore projects with <em>precision</em> and <em>purpose.</em>
+      </h1>
+      <p class="lede reveal reveal-delay-2">
+        20+ years leading multi-million-dollar campaigns across Oil &amp; Gas,
+        Operations, Drilling, and the Energy Transition —
+        with full P&amp;L ownership and direct C-suite reporting.
+      </p>
+      <div class="tagline reveal reveal-delay-3">
+        <span>The Woodlands, Texas</span>
+        <span class="dot">◆</span>
+        <span>Oil &amp; Gas</span>
+        <span class="dot">◆</span>
+        <span>Energy Transition</span>
+        <span class="dot">◆</span>
+        <span>Offshore Renewables</span>
+      </div>
+      <div class="hero-ctas reveal reveal-delay-4">
+        <a href="CV_Benoit_CopinFleury_EN_2026.pdf" download class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          Get in touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="portrait-wrap reveal reveal-delay-2">
+      <div class="portrait" id="portrait">
+        <img src="photo.jpg" alt="Benoît-Damien Copin-Fleury — Senior Project Director" />
+        <div class="portrait-overlay" aria-hidden="true"></div>
+        <div class="portrait-plate" aria-hidden="true">
+          <span class="plate-name">Benoît-Damien Copin-Fleury</span>
+          <span class="plate-title">Senior Project Director</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <span class="line"></span>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Professional Summary</span>
+      <h2>Operator-level accountability across the most demanding project environments.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="col-lead">
+          Results-driven Project Director combining <em>Project Manager</em>,
+          <em>Drilling Manager</em>, <em>Operations Manager</em>, and
+          <em>Country Manager</em> capabilities in a single mandate —
+          with 15+ years of direct VP / C-suite reporting.
+        </p>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p>
+          Most recently pseudo-operator PM for Sonangol's Pacassa IWCC Project
+          (Block 03/05, Angola), where Halliburton assumed full operator-level
+          accountability for end-to-end well delivery. The rationale of IWCC
+          is a measurable reduction in Total Cost of Ownership — consolidating
+          multi-PSL and 3P delivery under one accountable entity, eliminating
+          coordination overhead, and compressing the supply chain.
+        </p>
+        <p>
+          Proven at leading multidisciplinary teams of 25+, owning full P&amp;L
+          and AFE/BOD cycles, integrating complex contractor ecosystems, and
+          holding direct relationships with major IOCs and NOCs — TotalEnergies,
+          Sonangol, OMV Petrom, STAATSOLIE. Actively transitioning toward
+          offshore wind, hydrogen, CCUS, and energy storage.
+        </p>
+
+        <div class="quickfacts">
+          <div class="qf reveal reveal-delay-1">
+            <div class="qf-value"><span class="count" data-to="20">0</span>+</div>
+            <span class="qf-label">Years experience</span>
+          </div>
+          <div class="qf reveal reveal-delay-2">
+            <div class="qf-value">$<span class="count" data-to="150">0</span>M+</div>
+            <span class="qf-label">P&amp;L ownership</span>
+          </div>
+          <div class="qf reveal reveal-delay-3">
+            <div class="qf-value"><span class="count" data-to="25">0</span>+</div>
+            <span class="qf-label">Direct reports</span>
+          </div>
+          <div class="qf reveal reveal-delay-4">
+            <div class="qf-value"><span class="count" data-to="5">0</span></div>
+            <span class="qf-label">Languages spoken</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CORE COMPETENCIES ============== -->
+<section id="expertise">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Core Competencies</span>
+      <h2>A full-spectrum delivery toolkit — engineered over two decades.</h2>
+    </div>
+    <div class="comp-grid">
+      <!-- tiles populated via JS for staggered reveal -->
+      <div class="comp-cell reveal"><span class="num">01</span><h4>Project Management (IWCC / EPC)</h4></div>
+      <div class="comp-cell reveal reveal-delay-1"><span class="num">02</span><h4>Operations Management</h4></div>
+      <div class="comp-cell reveal reveal-delay-2"><span class="num">03</span><h4>P&amp;L Ownership up to $150M+</h4></div>
+      <div class="comp-cell reveal reveal-delay-3"><span class="num">04</span><h4>Energy Transition &amp; ENR</h4></div>
+
+      <div class="comp-cell reveal"><span class="num">05</span><h4>Offshore Wind Development</h4></div>
+      <div class="comp-cell reveal reveal-delay-1"><span class="num">06</span><h4>Hydrogen &amp; CCUS</h4></div>
+      <div class="comp-cell reveal reveal-delay-2"><span class="num">07</span><h4>Deepwater Exploration</h4></div>
+      <div class="comp-cell reveal reveal-delay-3"><span class="num">08</span><h4>Well Engineering &amp; Drilling</h4></div>
+
+      <div class="comp-cell reveal"><span class="num">09</span><h4>TCO Reduction Strategy</h4></div>
+      <div class="comp-cell reveal reveal-delay-1"><span class="num">10</span><h4>Supply Chain &amp; Logistics</h4></div>
+      <div class="comp-cell reveal reveal-delay-2"><span class="num">11</span><h4>Risk &amp; HSE Governance</h4></div>
+      <div class="comp-cell reveal reveal-delay-3"><span class="num">12</span><h4>IOC / NOC Client Relations</h4></div>
+
+      <div class="comp-cell reveal"><span class="num">13</span><h4>Business Development &amp; Sales</h4></div>
+      <div class="comp-cell reveal reveal-delay-1"><span class="num">14</span><h4>Direct C-Suite Reporting (15+ yrs)</h4></div>
+      <div class="comp-cell reveal reveal-delay-2"><span class="num">15</span><h4>Multicultural Leadership (25+ ppl)</h4></div>
+      <div class="comp-cell reveal reveal-delay-3"><span class="num">16</span><h4>Multi-Contractor &amp; 3P Integration</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== EXPERIENCE ============== -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Professional Experience</span>
+      <h2>A track record built across four continents and five languages.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-date">Jan 2025 – Feb 2026</div>
+        <h3>HPM Country PM · Drilling &amp; Operations Manager</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Luanda, Angola</div>
+        <ul>
+          <li>Pseudo-operator PM for Sonangol's Pacassa IWCC Project (Block 03/05), a 4-well shallow-water development campaign across 2 platforms.</li>
+          <li>Reported to Country VP and Africa Area VP; exercised full operator-level authority across well engineering, drilling, completions, logistics, HSE, procurement, and contracts.</li>
+          <li>Managed all Halliburton PSLs plus 50+ contracts across 30+ third-party vendors, including rig &amp; marine fleet, full OCTG stack, wellhead/Xmas tree, and QA/QC inspection.</li>
+          <li>Led 25+ direct reports; designed P&amp;L architecture from scratch (WBS, cost tracking, LTF, 3P invoicing, AFE/BOD/SOR).</li>
+          <li>Drove TCO reduction strategy and continuous improvement culture — reducing NPT and lowering cost per well across the campaign.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">Sep 2023 – Feb 2025</div>
+        <h3>HPM Project Manager — Offshore Exploration</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Beirut, Lebanon &amp; Bucharest, Romania</div>
+        <ul>
+          <li>Led major offshore deepwater exploration projects for TotalEnergies (Lebanon) and OMV Petrom (Romania).</li>
+          <li>Coordinated multidisciplinary drilling services teams; ensured on-time, on-budget delivery and full contract compliance across a dual-geography assignment.</li>
+          <li>Primary escalation point for technical and commercial issues with senior operator counterparts.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">Jan 2021 – On hold</div>
+        <h3>Founder &amp; General Manager</h3>
+        <div class="tl-company">ABWELLEX Chemicals Ltda. <span class="sep">◆</span> Brazil</div>
+        <ul>
+          <li>Founded a B2B chemical distribution business serving SMEs across Latin America, leveraging industry networks from prior O&amp;G experience.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">May 2019 – May 2020</div>
+        <h3>HPM Sr. Country Project Manager</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Paramaribo, Suriname</div>
+        <ul>
+          <li>Managed offshore exploration project for STAATSOLIE; oversaw integrated drilling service contracts in a frontier deepwater environment.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">Dec 2018 – Apr 2019</div>
+        <h3>HPM Sr. Consulting Project Manager</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Cayenne, French Guiana</div>
+        <ul>
+          <li>Led TotalEnergies Ultra-Deep Water Exploration Project; managed planning, budgeting, risk, and C-suite stakeholder communication.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">Mar 2015 – Dec 2016</div>
+        <h3>Senior Account Manager — Business Development</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Buenos Aires, Argentina</div>
+        <ul>
+          <li>Managed $150M+ account portfolio across unconventional and mature field operations.</li>
+          <li>Led cross-functional BD team; delivered tailored technical and commercial solutions for key IOCs and NOCs.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">Jul 2013 – Mar 2015</div>
+        <h3>Account &amp; Project Manager — BD (IOCs)</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Rio de Janeiro, Brazil</div>
+        <ul>
+          <li>Owned a $75M account; developed deepwater exploration strategies for major IOCs in Brazil and Uruguay.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">Jun 2011 – Jul 2013</div>
+        <h3>TOTAL Global Account Manager — BD</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Pau, France</div>
+        <ul>
+          <li>Managed $50M+ global account portfolio for TotalEnergies; led executive-level deepwater exploration BD.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">May 2010 – May 2011</div>
+        <h3>Senior Technical Engineering Instructor</h3>
+        <div class="tl-company">Halliburton <span class="sep">◆</span> Houston, TX, USA</div>
+        <ul>
+          <li>Designed and delivered advanced technical training in engineering, electronics, and BD for field engineers and sales professionals.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">May 2005 – May 2010</div>
+        <h3>M/LWD Senior Field Engineer — Sperry Drilling</h3>
+        <div class="tl-company">Halliburton — Sperry Drilling <span class="sep">◆</span> Global</div>
+        <ul>
+          <li>Led formation evaluation and directional surveys across offshore projects in Asia, Africa, and the Americas.</li>
+          <li>Consistently achieved high-QA service delivery in challenging deepwater environments (China, Malaysia, Gabon &amp; others).</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-date">2001 – 2005</div>
+        <h3>Earlier Career</h3>
+        <div class="tl-company">Jabil / Philips · Neyrfor / Weatherford · Geoservices / Schlumberger</div>
+        <ul>
+          <li>Quality Manager (Jabil/Philips, 2004–2005); MWD Engineer (Neyrfor/Weatherford, 2002–2004); Testing &amp; Data Engineer (Geoservices/Schlumberger, 2001–2002).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PROJECTS / PORTFOLIO ============== -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Selected Projects</span>
+      <h2>Signature engagements, from frontier deepwater to IWCC pseudo-operator delivery.</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project reveal">
+        <span class="pr-tag">IWCC · Pseudo-operator</span>
+        <h3>Pacassa IWCC — Block 03/05</h3>
+        <div class="pr-client">Sonangol · Offshore Angola</div>
+        <p>End-to-end well delivery under Integrated Well Construction &amp; Completion; 4-well campaign across 2 platforms. Full operator-level authority on behalf of Halliburton.</p>
+        <div class="pr-metrics">
+          <div class="m"><strong>4</strong>Wells</div>
+          <div class="m"><strong>2</strong>Platforms</div>
+          <div class="m"><strong>30+</strong>3P vendors</div>
+        </div>
+      </article>
+
+      <article class="project reveal reveal-delay-1">
+        <span class="pr-tag">Deepwater Exploration</span>
+        <h3>Lebanon &amp; Romania Campaigns</h3>
+        <div class="pr-client">TotalEnergies · OMV Petrom</div>
+        <p>Dual-geography offshore exploration project management. Integrated service contracts from mobilisation through final well handover, with direct senior-operator engagement.</p>
+        <div class="pr-metrics">
+          <div class="m"><strong>2</strong>Geographies</div>
+          <div class="m"><strong>IOC</strong>Clients</div>
+          <div class="m"><strong>E2E</strong>Delivery</div>
+        </div>
+      </article>
+
+      <article class="project reveal reveal-delay-2">
+        <span class="pr-tag">Frontier Deepwater</span>
+        <h3>STAATSOLIE Suriname</h3>
+        <div class="pr-client">STAATSOLIE · Offshore Suriname</div>
+        <p>Country PM for offshore exploration in a frontier deepwater basin. Integrated drilling service contracts delivered safely and efficiently in a complex regulatory environment.</p>
+        <div class="pr-metrics">
+          <div class="m"><strong>NOC</strong>Client</div>
+          <div class="m"><strong>Frontier</strong>Basin</div>
+          <div class="m"><strong>Safe</strong>Delivery</div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <span class="pr-tag">Ultra-Deepwater</span>
+        <h3>TotalEnergies E&amp;P — French Guiana</h3>
+        <div class="pr-client">TotalEnergies · Ultra-Deep Water</div>
+        <p>Consulting Sr. PM for an ultra-deepwater exploration project. Led planning, budgeting, risk management, and C-suite stakeholder communication.</p>
+        <div class="pr-metrics">
+          <div class="m"><strong>UDW</strong>Setting</div>
+          <div class="m"><strong>C-Suite</strong>Reporting</div>
+          <div class="m"><strong>Risk</strong>Owner</div>
+        </div>
+      </article>
+
+      <article class="project reveal reveal-delay-1">
+        <span class="pr-tag">Business Development</span>
+        <h3>Global &amp; Regional BD — LATAM / EU</h3>
+        <div class="pr-client">TotalEnergies · IOC / NOC portfolio</div>
+        <p>Global account lead for TotalEnergies ($50M+), regional BD in Argentina ($150M+) and Brazil ($75M). Executive-level client relationships and multi-PSL commercial strategies.</p>
+        <div class="pr-metrics">
+          <div class="m"><strong>$150M+</strong>Portfolio</div>
+          <div class="m"><strong>$75M</strong>Deepwater</div>
+          <div class="m"><strong>$50M+</strong>Global acct</div>
+        </div>
+      </article>
+
+      <article class="project reveal reveal-delay-2">
+        <span class="pr-tag">Energy Transition</span>
+        <h3>ENR — Offshore Wind, H₂, CCUS</h3>
+        <div class="pr-client">Active transition focus</div>
+        <p>Actively translating offshore O&amp;G delivery methodology into offshore wind, hydrogen, CCUS, and energy storage — from supply chain integration to multi-contractor HSE governance.</p>
+        <div class="pr-metrics">
+          <div class="m"><strong>Wind</strong>Offshore</div>
+          <div class="m"><strong>H₂</strong>Hydrogen</div>
+          <div class="m"><strong>CCUS</strong>Carbon</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Get in Touch</span>
+      <h2>Open to Project Director, Operations, and Energy Transition mandates.</h2>
+      <p>Available globally — comfortable across Africa, LATAM, Europe, the Middle East, and North America.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="reveal">
+        <ul class="contact-list">
+          <li>
+            <span class="ic">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v16H4z"/><polyline points="4,6 12,13 20,6"/></svg>
+            </span>
+            <div>
+              <div class="lbl">Email</div>
+              <a class="val" href="mailto:benoit.copinfleury@outlook.com">benoit.copinfleury@outlook.com</a>
+            </div>
+          </li>
+          <li>
+            <span class="ic">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92V21a1 1 0 0 1-1.11 1A19.86 19.86 0 0 1 2 3.11 1 1 0 0 1 3 2h4.09a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.29 1L7.21 9.79a16 16 0 0 0 7 7l2.05-2.05a1 1 0 0 1 1-.24l4 1a1 1 0 0 1 .74 1Z"/></svg>
+            </span>
+            <div>
+              <div class="lbl">Phone</div>
+              <a class="val" href="tel:+17138296252">+1 713 829-6252</a>
+            </div>
+          </li>
+          <li>
+            <span class="ic">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <div class="lbl">Location</div>
+              <span class="val">The Woodlands, Texas — US</span>
+            </div>
+          </li>
+          <li>
+            <span class="ic">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+            </span>
+            <div>
+              <div class="lbl">Languages</div>
+              <span class="val">FR · EN · PT · ES · IT (basic)</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/benoit-d-copin-fleury" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg>
+          </a>
+          <a href="mailto:benoit.copinfleury@outlook.com" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M12 12.7 0 5.4V4c0-1.1.9-2 2-2h20c1.1 0 2 .9 2 2v1.4l-12 7.3ZM24 8v12c0 1.1-.9 2-2 2H2c-1.1 0-2-.9-2-2V8l12 7.3L24 8Z"/></svg>
+          </a>
+          <a href="CV_Benoit_CopinFleury_EN_2026.pdf" download aria-label="Download CV">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7ZM5 18v2h14v-2H5Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal reveal-delay-1" id="contactForm" action="mailto:benoit.copinfleury@outlook.com" method="post" enctype="text/plain">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="company">Company / Role</label>
+          <input type="text" id="company" name="company" autocomplete="organization" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+          Send Message
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <p class="form-note">This form opens your email client with the message pre-filled. For more structured contact, email is the fastest route.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Benoît-Damien Copin-Fleury · All rights reserved.</div>
+    <div>French Citizen · US L2 EAD (unrestricted)</div>
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Scroll state for nav
+  const nav = document.getElementById('nav');
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  };
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Mobile nav
+  const toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', () => nav.classList.toggle('open'));
+  document.querySelectorAll('#navLinks a').forEach(a => {
+    a.addEventListener('click', () => nav.classList.remove('open'));
+  });
+
+  // Reveal on scroll via IntersectionObserver
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.14, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .tl-item').forEach(el => io.observe(el));
+
+  // Animated counters
+  const counters = document.querySelectorAll('.count');
+  const countObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const to = parseInt(el.dataset.to || '0', 10);
+      const duration = 1500;
+      const start = performance.now();
+      const tick = (t) => {
+        const p = Math.min(1, (t - start) / duration);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(to * eased).toString();
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      countObs.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(c => countObs.observe(c));
+
+  // Subtle parallax on portrait
+  const portrait = document.getElementById('portrait');
+  if (portrait && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let targetX = 0, targetY = 0, curX = 0, curY = 0;
+    const onMove = (ev) => {
+      const r = portrait.getBoundingClientRect();
+      const cx = r.left + r.width / 2;
+      const cy = r.top + r.height / 2;
+      targetX = Math.max(-1, Math.min(1, (ev.clientX - cx) / 400));
+      targetY = Math.max(-1, Math.min(1, (ev.clientY - cy) / 400));
+    };
+    window.addEventListener('mousemove', onMove);
+    const loop = () => {
+      curX += (targetX - curX) * 0.08;
+      curY += (targetY - curY) * 0.08;
+      portrait.style.transform = `perspective(900px) rotateY(${curX * 4}deg) rotateX(${-curY * 4}deg) translateZ(0)`;
+      requestAnimationFrame(loop);
+    };
+    loop();
+  }
+
+  // Active link highlight (optional subtle)
+  const sections = ['#about','#expertise','#experience','#projects','#contact']
+    .map(id => document.querySelector(id)).filter(Boolean);
+  const links = document.querySelectorAll('#navLinks a[href^="#"]');
+  const sectObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const id = '#' + e.target.id;
+      links.forEach(a => a.style.color = (a.getAttribute('href') === id) ? '#fff' : '');
+    });
+  }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+  sections.forEach(s => sectObs.observe(s));
+</script>
+</body>
+</html>
